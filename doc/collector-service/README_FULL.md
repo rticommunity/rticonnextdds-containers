@@ -842,7 +842,11 @@ Follow the steps below to enable _Monitoring Library 2.0_, then install and conf
 
 ## Release Notes
 
-Release notes for RTI _Connext_ products are available on the RTI Community Portal at https://community.rti.com/documentation. For patch release notes, contact our support team at support@rti.com to request the relevant Release Notes Supplement. For Docker image release notes, check RTI’s Github containers repository at https://github.com/rticommunity/rticonnextdds-containers.
+Release notes for RTI _Connext_ products are available on the RTI Community Portal at https://community.rti.com/documentation. 
+
+- For patch release notes, contact [RTI support](https://www.rti.com/support) or check the [RTI Community](https://community.rti.com/documentation) for a Release Notes Supplement. 
+- Supplements for security patches, for the latest _Connext_ LTS release, are also available on [RTI Community](https://community.rti.com/documentation). 
+- For Docker image release notes, check [RTI’s Github containers repository](https://github.com/rticommunity/rticonnextdds-containers).
 
 ## License
 
